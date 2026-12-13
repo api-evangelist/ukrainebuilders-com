@@ -1,0 +1,29 @@
+aid: ukrainebuilders-com
+name: Ukraine Builders
+description: 'Ukraine Builders is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/ukrainebuilders-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-13'
+modified: '2026-12-13'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://ukrainebuilders.com
+- type: Documentation
+  url: https://ukrainebuilders.com/developers
+x-submission-notes: Ukraine reconstruction tenders + contracts aggregated from Prozorro, World Bank, EU
+  TED, EBRD (cross-source joins, sector tagging = value added); JSON snapshots, OpenAPI /openapi.json,
+  MCP /api/mcp
+x-submission-probe: root 200; fake 404; docs 200; oas 200; docsp 404; api 404; llms 200
